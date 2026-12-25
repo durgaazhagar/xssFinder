@@ -1,0 +1,175 @@
+{
+  "contactBar": {
+    "contactItems": [
+      {
+        "type": "email",
+        "label": "durgaazhagar123@gmail.com",
+        "icon": "/images/icon/mail-icon.svg",
+        "link": "mailto:durgaazhagar123@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+91 8072971296",
+        "icon": "/images/icon/call-icon.svg",
+        "link": "tel:+918072971296"
+      },
+      {
+        "type": "location",
+        "label": "Chennai, Tamil Nadu, India",
+        "icon": "/images/icon/location-icon.svg",
+        "link": "#"
+      }
+    ],
+    "socialItems": [
+      {
+        "platform": "github",
+        "icon": "/images/icon/github-icon.svg",
+        "link": "https://github.com/durgaazhagar"
+      },
+      {
+        "platform": "linkedin",
+        "icon": "/images/icon/linkedin-icon.svg",
+        "link": "https://www.linkedin.com/in/durgaazhagar"
+      },
+      {
+        "platform": "portfolio",
+        "icon": "/images/icon/web-icon.svg",
+        "link": "/"
+      }
+    ]
+  },
+  "educationData": {
+    "education": [
+      {
+        "title": "B.E. Computer Science and Engineering",
+        "institution": "SKP Engineering College, Thiruvannamalai (Anna University)",
+        "period": "2023 - 2027",
+        "score": "CGPA: 8.42",
+        "description": ""
+      },
+      {
+        "title": "HSC",
+        "institution": "ASGG Higher Secondary School, Thirukovilur",
+        "period": "",
+        "score": "80%",
+        "description": ""
+      },
+      {
+        "title": "SSLC",
+        "institution": "ASGG Higher Secondary School, Thirukovilur",
+        "period": "",
+        "score": "90%",
+        "description": ""
+      }
+    ],
+    "coursework": [
+      "Web Application Development",
+      "Database Management Systems",
+      "Object-Oriented Programming",
+      "Software Engineering",
+      "Operating Systems",
+      "Computer Networks",
+      "Cloud Computing"
+    ],
+    "skillGroups": [
+      {
+        "name": "Languages",
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "SQL",
+          "HTML",
+          "CSS"
+        ]
+      },
+      {
+        "name": "Frontend",
+        "items": [
+          "React.js",
+          "Next.js",
+          "Vite",
+          "Tailwind CSS",
+          "React Router",
+          "Axios"
+        ]
+      },
+      {
+        "name": "Backend and APIs",
+        "items": [
+          "Node.js",
+          "Express",
+          "FastAPI",
+          "Django",
+          "REST APIs",
+          "JWT authentication",
+          "SQLAlchemy"
+        ]
+      },
+      {
+        "name": "Databases and Cloud",
+        "items": [
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "Supabase",
+          "AWS Cloud Fundamentals"
+        ]
+      },
+      {
+        "name": "Tools and Practices",
+        "items": [
+          "Git",
+          "GitHub",
+          "VS Code",
+          "Linux fundamentals",
+          "Agile",
+          "Technical documentation"
+        ]
+      },
+      {
+        "name": "Testing and Security",
+        "items": [
+          "Functional and manual testing",
+          "Debugging",
+          "Input validation",
+          "Vulnerability assessment"
+        ]
+      },
+      {
+        "name": "Spoken Languages",
+        "items": [
+          "English",
+          "Tamil"
+        ]
+      }
+    ]
+  },
+  "contactLinks": {
+    "socialLinks": [
+      {
+        "title": "GitHub",
+        "href": "https://github.com/durgaazhagar"
+      },
+      {
+        "title": "LinkedIn",
+        "href": "https://www.linkedin.com/in/durgaazhagar"
+      },
+      {
+        "title": "Portfolio",
+        "href": "/"
+      }
+    ]
+  },
+  "experienceData": [
+    {
+      "role": "Cybersecurity Intern",
+      "company": "Cyberwolf",
+      "duration": "1 Month",
+      "points": [
+        "Performed structured web application security testing and vulnerability assessment; documented findings.",
+        "Applied Python automation, input validation and vulnerability mitigation concepts."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "workData": [
+    {
+      "title": "WhatsApp CRM: Sales and Customer Management Platform",
+      "tech": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "WhatsApp Business API",
+        "Recharts"
+      ],
+      "points": [
+        "Built inbox, contacts, pipeline, broadcast and analytics screens with Recharts charts and CSV export.",
+        "Developed a webhook with HMAC signature verification and WhatsApp Graph API messaging.",
+        "Secured admin login with JWT, bcrypt, TOTP-based 2FA, rate limiting, Helmet and audit logs."
+      ],
+      "github": "https://github.com/durgaazhagar/whattsapp-crm",
+      "live": "https://whattsapp-crm.vercel.app"
+    },
+    {
+      "title": "TASK-FLOW: Employee Task Management System",
+      "tech": [
+        "React.js",
+        "Tailwind CSS",
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "JWT"
+      ],
+      "points": [
+        "Built owner and employee workflows to assign tasks, update progress, comment and report blockers.",
+        "Developed REST APIs with JWT, role-based access and a dashboard for workload and overdue tasks."
+      ],
+      "github": "https://github.com/durgaazhagar/employee-task-management"
+    },
+    {
+      "title": "BloodConnect CRM: AI-Assisted Blood Donor and Emergency Management",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "OpenAI API"
+      ],
+      "points": [
+        "Built donor, emergency request, campaign and hospital modules with JWT authentication.",
+        "Added donor scoring, demand forecasting and OpenAI-powered messaging and chatbot features."
+      ],
+      "github": "https://github.com/durgaazhagar/bc-crm-final-2026"
+    },
+    {
+      "title": "HexaQR: Secure QR Token System",
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT"
+      ],
+      "points": [
+        "Built a REST API for expiring, single-use QR codes secured with AES and HMAC-SHA256.",
+        "Added camera, image and manual token scanning, scan history and an admin dashboard."
+      ],
+      "github": "https://github.com/durgaazhagar/hexaqr"
+    },
+    {
+      "title": "CollegeFix: College Complaint Management System",
+      "tech": [
+        "Next.js 13",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase"
+      ],
+      "points": [
+        "Built complaint filing with category, location and photo upload, and status tracking.",
+        "Developed an admin panel for staff assignment, remarks and department-wise reports."
+      ],
+      "github": "https://github.com/durgaazhagar/campus-complient"
+    },
+    {
+      "title": "Mini ChatGPT Clone: AI Chat Application",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Axios"
+      ],
+      "points": [
+        "Built a chat UI with authentication, protected routes, message history and optimistic updates."
+      ],
+      "github": "https://github.com/durgaazhagar/chatgpt"
+    }
+  ],
+  "additionalProjects": [
+    "Web Application Vulnerability Scanner and XSS Finder (Python)",
+    "AI Phishing Detection System",
+    "Smart Grocery"
+  ]
+}
